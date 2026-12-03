@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    background-color: #f4f4f4;
+    padding: 30px 10px;
+    color: #333333;
+}
+
+/* Khung trang chính */
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e0e0e0;
+}
+
+/* Dải tiêu đề chính */
+header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 14px;
+    text-align: center;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    border-bottom: 1px solid #f0c0c8;
+}
+
+/* Khung chứa nội dung */
+.noi-dung {
+    padding: 25px 30px;
+}
+
+/* Khối nội dung + ảnh nằm gọn ở góc trên bên phải */
+.khoi-tren-phai {
+    float: right;
+    width: 48%; /* Chiếm khoảng nửa bên phải khung trang giống ảnh mẫu */
+    margin-bottom: 20px;
+}
+
+/* Ảnh nổi bên phải trong khối trên, để chữ tự động ôm quanh bên trái và phía dưới ảnh */
+.anh-sp {
+    float: right;
+    width: 185px;
+    height: 220px;
+    margin-left: 15px;
+    margin-bottom: 8px;
+}
+
+/* Khối nội dung nằm ở góc dưới bên trái */
+.khoi-duoi-trai {
+    clear: both; /* Ngắt float để tự động đẩy xuống dưới khối trên phải */
+    width: 48.4%;
+    padding-top: 10px;
+}
+
+/* Tiêu đề các mục con */
+h3 {
+    color: #C8102E;
+    font-size: 15px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+}
+
+h3:first-of-type {
+    margin-top: 0;
+}
+
+h3::before {
+    content: "□ ";
+    font-weight: bold;
+}
+
+/* Danh sách gạch đầu dòng */
+ul {
+    padding-left: 18px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 5px;
+}
