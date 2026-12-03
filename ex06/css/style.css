@@ -1,0 +1,102 @@
+
+/* Định dạng toàn bộ trang */
+body {
+    background-color: #FAF3E0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Khung nội dung */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề */
+h1 {
+    color: #E65100;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+/* Bố cục 2 cột */
+.content {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Cột hình ảnh */
+.image {
+    text-align: center;
+}
+
+.image img {
+    max-width: 100%;
+    height: 200px;
+}
+
+/* Bảng dữ liệu */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Hàng tiêu đề bảng */
+thead th {
+    background-color: #E65100;
+    color: #FFFFFF;
+    padding: 9px 12px;
+    font-weight: bold;
+}
+
+/* Cột STT */
+th:first-child,
+td:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+/* Cột tên món ăn */
+th:nth-child(2),
+td:nth-child(2) {
+    text-align: left;
+}
+
+/* Các ô trong bảng */
+th,
+td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #E0D6C2;
+}
+
+/* Dòng chẵn */
+tbody tr:nth-child(even) {
+    background-color: #FDF8EF;
+}
+
+/* Dòng lẻ */
+tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+/* Hiệu ứng khi di chuột */
+tbody tr:hover {
+    background-color: #FCE8CF;
+}
+
+/* Hỗ trợ màn hình nhỏ */
+@media (max-width: 600px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .image img {
+        max-width: 220px;
+    }
+}

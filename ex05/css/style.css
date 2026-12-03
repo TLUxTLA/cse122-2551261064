@@ -1,0 +1,73 @@
+
+/* Thiết lập chung cho trang web */
+body {
+    font-family: "Times New Roman", serif;
+    background-color: white;
+}
+
+/* Khung nội dung */
+.container {
+    width: 700px;
+    margin: 30px auto;
+}
+
+/* Tiêu đề chính */
+h1 {
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+/* Bố cục 2 cột */
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+/* Cột bên trái */
+.cot-trai {
+    text-align: center;
+}
+
+.cot-trai img {
+    width: 180px;
+    height: auto;
+}
+
+/* Tiêu đề các mục */
+h2 {
+    display: inline-block;
+    background-color: #FFC0CB;
+    padding: 4px 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Danh sách */
+ul {
+    line-height: 1.9;
+    padding-left: 20px;
+}
+
+/* Danh sách mục Giới thiệu */
+.ds-vuong {
+    list-style-type: square;
+}
+
+/* Danh sách mục Liên hệ */
+.ds-tron {
+    list-style-type: circle;
+}
+
+/* Bản quyền */
+.ban-quyen {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ban-quyen a {
+    color: #0000EE;
+    text-decoration: underline;
+}
