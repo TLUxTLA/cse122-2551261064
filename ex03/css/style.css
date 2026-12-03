@@ -1,0 +1,104 @@
+
+/* 1. Cài đặt toàn bộ trang */
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    /* Nền chuyển màu xanh biển */
+    background: linear-gradient(
+        180deg,
+        #7ec8e3,
+        #0a5c8a
+    );
+
+    font-family: Arial, sans-serif;
+}
+
+/* 2. Khung bài viết */
+.bai-viet {
+    width: 820px;
+    max-width: calc(100% - 56px);
+
+    margin: 40px auto;
+    padding: 28px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 10px;
+
+    overflow: auto;
+}
+
+/* 3. Tiêu đề */
+h1 {
+    text-align: center;
+    color: #0b3d5c;
+    font-size: 28px;
+
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* 4. Đoạn mở đầu Sapo */
+.sapo {
+    background: #0b3d5c;
+    color: #ffffff;
+
+    font-style: italic;
+
+    padding: 14px 18px;
+
+    border-radius: 6px;
+
+    line-height: 1.6;
+}
+
+/* 5. Hình ảnh bên phải */
+.hinh-anh {
+    width: 38%;
+
+    float: right;
+
+    margin-left: 15px;
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+}
+
+/* 6. Định dạng đoạn thân bài */
+.than-bai {
+    line-height: 1.6;
+    text-align: justify;
+
+    color: #222222;
+}
+
+/* 7. Phóng to chữ cái đầu tiên */
+.than-bai::first-letter {
+    color: #0b3d5c;
+
+    font-size: 3rem;
+    font-weight: bold;
+
+    float: left;
+
+    line-height: 0.85;
+
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+/* 8. Điều chỉnh trên điện thoại */
+@media (max-width: 600px) {
+    .bai-viet {
+        width: auto;
+        max-width: none;
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .hinh-anh {
+        width: 100%;
+        float: none;
+        margin: 0 0 15px;
+    }
+}
