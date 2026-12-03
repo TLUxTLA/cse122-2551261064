@@ -1,0 +1,140 @@
+/* Reset mặc định */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* 1. Khung thẻ CV: Rộng 860px, bo góc 12px, chia 2 cột bằng Grid */
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+}
+
+/* 2. Cột thông tin trái: Nền chuyển sắc, chữ trắng */
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 3. Avatar chữ tròn: 110px x 110px, nền trắng, chữ xanh */
+.avatar {
+  width: 110px;
+  height: 110px;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.cot-trai h1 {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.chuc-danh {
+  font-size: 13.5px;
+  color: #e3ebf5;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Căn trái danh sách liên hệ */
+.danh-sach-lien-he {
+  width: 100%;
+  list-style: none;
+  font-size: 13.5px;
+  text-align: left;
+}
+
+.danh-sach-lien-he li {
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+/* 4. Cột nội dung phải */
+.cot-phai {
+  padding: 36px 40px;
+  color: #333333;
+}
+
+.muc-cv {
+  margin-bottom: 24px;
+}
+
+.muc-cv:last-child {
+  margin-bottom: 0;
+}
+
+/* Tiêu đề mục cột phải: Chữ #1565C0, viền dưới 2px solid #e3ebf5 */
+.cot-phai h3 {
+  color: #1565C0;
+  font-size: 13px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e3ebf5;
+  margin-bottom: 12px;
+}
+
+.muc-cv p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* Danh sách kỹ năng dạng chip bo tròn */
+.danh-sach-ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  background-color: #eef4fa;
+  color: #1565C0;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Liên kết */
+.lien-ket {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.lien-ket a {
+  color: #1565C0;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.lien-ket a:hover {
+  color: #0d3f7a;
+}
