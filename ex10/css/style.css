@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+
+.the-form {
+  width: 660px;
+  background-color: #FFFFFF;
+  border-radius: 12px;      
+  overflow: hidden;         
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.the-form header {
+  background-color: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.the-form header p {
+  font-size: 14px;
+}
+
+
+.the-form form {
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; 
+}
+
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.o-nhap label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.o-nhap input,
+.o-nhap select,
+.o-nhap textarea {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+
+.dong-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.dong-nut button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-nhap-lai {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
