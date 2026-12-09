@@ -1,0 +1,18 @@
+/* Đặt màu nền tổng thể cho trang giống giao diện mẫu */
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Đẩy footer luôn nằm dưới cùng màn hình */
+main {
+    flex: 1;
+}
+
+/* Thiết lập chiều cao cố định và chống méo ảnh cho thẻ Card */
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
