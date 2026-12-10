@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký Câu lạc bộ Lập trình Web</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light py-5">
+    <div class="container">
+        <div class="card mx-auto shadow-sm custom-card">     
+            <div class="card-header bg-success text-white fw-bold fs-5 text-center py-3">
+                Đăng ký Câu lạc bộ Lập trình Web
+            </div>
+            <div class="card-body p-4">
+                <div id="alertMessage" class="alert alert-success d-none" role="alert"></div>
+                <form id="registerForm" class="row g-3" novalidate>                    
+                    <div class="col-md-6">
+                        <label for="fullName" class="form-label fw-semibold">Họ và tên</label>
+                        <input type="text" class="form-control" id="fullName" placeholder="Nguyễn Văn A" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="studentId" class="form-label fw-semibold">Mã sinh viên</label>
+                        <input type="text" class="form-control" id="studentId" placeholder="2251172001" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="email" class="form-label fw-semibold">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="sv@tlu.edu.vn" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="classSelect" class="form-label fw-semibold">Lớp</label>
+                        <select class="form-select" id="classSelect" required>
+                            <option value="64KTPM1">64KTPM1</option>
+                            <option value="64KTPM2">64KTPM2</option>
+                            <option value="64CNTT1">64CNTT1</option>
+                            <option value="64HTTT1">64HTTT1</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label fw-semibold d-block">Kỹ năng yêu thích</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="skill" id="skillHtmlCss" value="HTML5 / CSS3" checked>
+                            <label class="form-check-label" for="skillHtmlCss">HTML5 / CSS3</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="skill" id="skillJs" value="JavaScript">
+                            <label class="form-check-label" for="skillJs">JavaScript</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="skill" id="skillBootstrap" value="Bootstrap 5">
+                            <label class="form-check-label" for="skillBootstrap">Bootstrap 5</label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <label for="goal" class="form-label fw-semibold">Mục tiêu tham gia</label>
+                        <textarea class="form-control" id="goal" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..." required></textarea>
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="commitment" required>
+                            <label class="form-check-label" for="commitment">
+                                Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col-12 text-end mt-4">
+                        <button type="reset" class="btn btn-secondary me-2">Nhập lại</button>
+                        <button type="submit" class="btn btn-success">Đăng ký ngay</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://jsdelivr.net"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
