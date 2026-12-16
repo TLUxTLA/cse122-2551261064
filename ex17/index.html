@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="register-form">
+
+            <h1>Đăng ký tài khoản</h1>
+
+            <p class="description">
+                Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.
+            </p>
+
+            <form id="registerForm" novalidate>
+
+                <div class="form-group">
+                    <label for="fullname">Họ và tên</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Nhập họ và tên"
+                    >
+
+                    <small id="fullnameMessage"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+
+                    <input
+                        type="text"
+                        id="email"
+                        placeholder="Nhập email"
+                    >
+
+                    <small id="emailMessage"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mật khẩu</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Nhập mật khẩu"
+                    >
+
+                    <small id="passwordMessage"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">
+                        Xác nhận mật khẩu
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Nhập lại mật khẩu"
+                    >
+
+                    <small id="confirmPasswordMessage"></small>
+                </div>
+
+                <button type="submit">Đăng ký</button>
+
+                <p id="successMessage"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
