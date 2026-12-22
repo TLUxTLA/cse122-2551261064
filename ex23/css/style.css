@@ -1,0 +1,77 @@
+css
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.khung-chinh {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.tieu-de {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tieu-de h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.tieu-de p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.thu-vien {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.o-anh {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.o-anh img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+    transform: scale(1.1);
+}
+
+.lop-phu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 28px 16px 12px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    transition: opacity 0.3s ease, padding-bottom 0.3s ease;
+}
+
+.o-anh:hover .lop-phu {
+    padding-bottom: 16px;
+}

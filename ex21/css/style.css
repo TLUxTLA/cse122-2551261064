@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 220px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu content ads";
+    min-height: 100vh;
+}
+
+.banner {
+    grid-area: banner;
+    background: #C62828 url("../images/Nen_banner.jpg") no-repeat center center;
+    background-size: cover;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    gap: 15px;
+}
+
+.banner .logo {
+    max-height: 50px;
+}
+
+.banner h1 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu {
+    grid-area: menu;
+    background: linear-gradient(to bottom, #C62828, #8E0000);
+    padding: 15px 0;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.menu li a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.content {
+    grid-area: content;
+    padding: 25px 30px;
+    background-color: #fafafa;
+}
+
+.content h2 {
+    color: #C62828;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.sub-menu {
+    background-color: #FFE082;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.sub-menu ul {
+    display: flex;
+    gap: 25px;
+    padding-left: 15px;
+}
+
+.sub-menu li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.sub-menu li a:hover {
+    color: #C62828;
+    text-decoration: underline;
+}
+
+.exercise-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.exercise-preview {
+    text-align: center;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.ads {
+    grid-area: ads;
+    padding: 20px 15px;
+    background-color: #fafafa;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.ads img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
